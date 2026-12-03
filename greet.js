@@ -1,2 +1,2 @@
-function greet(name) { return 'Hello ' + name; }
+function greet(name) { return 'Helo ' + name; }
 module.exports = { greet };
