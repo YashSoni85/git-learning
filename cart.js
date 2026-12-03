@@ -6,4 +6,9 @@ function discount(amount, percent) {
   return amount * (percent / 100);
 }
 
-module.exports = { subtotal, discount };
+function total(items, percent) {
+  const sub = subtotal(items);
+  return sub - discount(sub, percent);
+}
+
+module.exports = { subtotal, discount, total };
